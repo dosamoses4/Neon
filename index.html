@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Important Question ❤️</title>
+<style>
+    body {
+        margin: 0;
+        height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+        font-family: Arial, sans-serif;
+        text-align: center;
+        overflow: hidden;
+    }
+
+    .card {
+        background: white;
+        padding: 40px;
+        border-radius: 20px;
+        box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+        max-width: 420px;
+        animation: fadeIn 1.5s ease;
+    }
+
+    h1 {
+        color: #ff4d6d;
+    }
+
+    p {
+        font-size: 18px;
+        color: #444;
+        line-height: 1.6;
+    }
+
+    .buttons {
+        margin-top: 25px;
+    }
+
+    button {
+        padding: 10px 20px;
+        margin: 5px;
+        border: none;
+        border-radius: 20px;
+        background: #ff4d6d;
+        color: white;
+        cursor: pointer;
+        font-size: 16px;
+        transition: transform 0.2s ease;
+    }
+
+    button:hover {
+        transform: scale(1.1);
+    }
+
+    .hidden {
+        display: none;
+        margin-top: 20px;
+        color: #ff4d6d;
+        font-weight: bold;
+        font-size: 18px;
+    }
+
+    @keyframes fadeIn {
+        from {opacity: 0; transform: translateY(20px);}
+        to {opacity: 1; transform: translateY(0);}
+    }
+</style>
+</head>
+<body>
+
+<div class="card">
+    <h1>Happy Valentine Day ❤️</h1>
+
+    <p>
+        Oluwadarasimi,  
+        After careful emotional calculations…  
+        I have one very important question 😌
+    </p>
+
+    <h2>Do you like me?</h2>
+
+    <div class="buttons">
+        <button onclick="showLove()">Yes ❤️</button>
+        <button onclick="showLove()">Absolutely 😍</button>
+    </div>
+
+    <div id="finalMessage" class="hidden">
+        I knew it 😌💕  
+
+        Just so you know…  
+        I like you even more.  
+
+        Happy Valentine Day ❤️
+    </div>
+</div>
+
+<script>
+function showLove() {
+    document.getElementById("finalMessage").style.display = "block";
+}
+</script>
+
+</body>
+</html>
